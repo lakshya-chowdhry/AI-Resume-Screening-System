@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+env/
+venv/
+*.pyc
+*.pyo
+*.pyd
+.Python
+model/*.pkl
+outputs/logs.txt
+.DS_Store
+*.log
+.streamlit/secrets.toml
+data/dataset.csv
